@@ -1,0 +1,32 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "yourname.ai-level-generator",
+	"name": "AI Level Generator",
+	"version": "v1.0.0",
+	"developer": "yourname",
+	"description": "Generates Geometry Dash level layouts from a text prompt using the OpenAI API (ChatGPT models).",
+	"settings": {
+		"api-key": {
+			"type": "string",
+			"name": "OpenAI API key",
+			"description": "Your key from platform.openai.com/api-keys. Stored locally in the mod settings.",
+			"default": ""
+		},
+		"model": {
+			"type": "string",
+			"name": "Model",
+			"description": "Model used to generate levels.",
+			"default": "gpt-6.2-sol"
+		},
+		"max-length": {
+			"type": "int",
+			"name": "Max level length (blocks)",
+			"default": 300,
+			"min": 50,
+			"max": 1000
+		}
+	}
+}
